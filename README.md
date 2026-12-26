@@ -7,7 +7,7 @@
 <!-- START_ACTIVITY -->
 ### 🚀 Latest Committed Projects
 
-- **[pussycowbot](https://github.com/tekofx/pussycowbot)** (`Go`) — Last pushed: *2026-12-21 08:31 UTC*
+- **[pussycowbot](https://github.com/tekofx/pussycowbot)** (`Go`) — Last pushed: *2026-12-25 19:34 UTC*
 - **[navidrome-now-playing](https://github.com/tekofx/navidrome-now-playing)** (`TypeScript`) — Last pushed: *2026-11-15 12:22 UTC*
 - **[wooacry-extension](https://github.com/tekofx/wooacry-extension)** (`TypeScript`) — Last pushed: *2026-11-15 09:30 UTC*
 - **[lamina](https://github.com/tekofx/lamina)** (`Go`) — Last pushed: *2026-11-13 13:04 UTC*
@@ -15,9 +15,9 @@
 
 ### 💻 Recently Used Languages
 
-- **Kotlin**: `█████████░` 89.7%
+- **Kotlin**: `█████████░` 89.6%
 - **TypeScript**: `█░░░░░░░░░` 6.2%
-- **Go**: `░░░░░░░░░░` 3.1%
+- **Go**: `░░░░░░░░░░` 3.2%
 - **Dockerfile**: `░░░░░░░░░░` 0.6%
 - **HTML**: `░░░░░░░░░░` 0.2%
 <!-- END_ACTIVITY -->
